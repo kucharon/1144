@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>回收管理系统 - 价格查询</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部 -->
+    <div class="header">
+        <div class="header-left">
+            <i class="fas fa-arrow-left" onclick="navigateTo('home')"></i>
+        </div>
+        <div class="header-title">价格查询</div>
+        <div class="header-right"></div>
+    </div>
+    
+    <div class="container">
+        <!-- 价格说明 -->
+        <div class="card">
+            <div style="font-size: 14px; color: #666; line-height: 1.5;">
+                <p>以下价格仅供参考，实际回收价格可能会根据物品的品牌、型号、成色等因素有所调整。</p>
+                <p>最终回收价格以现场评估为准。</p>
+            </div>
+        </div>
+        
+        <!-- 价格列表 -->
+        <div class="card">
+            <div class="price-item">
+                <span class="price-name">大家电</span>
+                <span class="price-value">80-150元/台</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">小数码</span>
+                <span class="price-value">200-500元/件</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">小配件</span>
+                <span class="price-value">50-200元/件</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">旧手机</span>
+                <span class="price-value">100-1000元/部</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">旧电脑</span>
+                <span class="price-value">300-1500元/台</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">打印机</span>
+                <span class="price-value">50-300元/台</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">复印机</span>
+                <span class="price-value">200-800元/台</span>
+            </div>
+            <div class="price-item">
+                <span class="price-name">其他</span>
+                <span class="price-value">面议</span>
+            </div>
+        </div>
+        
+        <!-- 预约回收按钮 -->
+        <button class="btn btn-primary" onclick="navigateTo('appointment')">
+            立即预约回收
+        </button>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>

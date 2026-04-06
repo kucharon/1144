@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>回收管理系统 - 首页</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部 -->
+    <div class="header">
+        <div class="header-left"></div>
+        <div class="header-title">首页</div>
+        <div class="header-right">
+            <i class="fas fa-bell" onclick="showToast('消息通知')"></i>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- 用户信息 -->
+        <div class="card">
+            <div style="display: flex; align-items: center;">
+                <div class="customer-avatar">
+                    <span>用</span>
+                </div>
+                <div style="flex: 1; margin-left: 16px;">
+                    <div style="font-size: 16px; font-weight: 600; color: #333; margin-bottom: 4px;">用户</div>
+                    <div style="font-size: 12px; color: #666;">欢迎使用回收管理系统</div>
+                </div>
+                <div style="margin-left: 16px;">
+                    <i class="fas fa-cog" style="font-size: 20px; color: #666;" onclick="navigateTo('profile')"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 快捷操作 -->
+        <div class="card">
+            <div class="grid">
+                <div class="grid-item" onclick="navigateTo('appointment')">
+                    <i class="fas fa-calendar-plus"></i>
+                    <span>回收预约</span>
+                </div>
+                <div class="grid-item" onclick="navigateTo('price')">
+                    <i class="fas fa-tag"></i>
+                    <span>价格查询</span>
+                </div>
+                <div class="grid-item" onclick="navigateTo('orders')">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>我的订单</span>
+                </div>
+                <div class="grid-item" onclick="navigateTo('address')">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>地址管理</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 回收流程 -->
+        <div class="home-card">
+            <div class="home-card-title">回收流程</div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #3b82f6; color: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;">
+                        1
+                    </div>
+                    <div style="font-size: 12px; color: #333;">预约回收</div>
+                </div>
+                <div style="width: 20px; height: 1px; background-color: #e5e5e5;"></div>
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #3b82f6; color: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;">
+                        2
+                    </div>
+                    <div style="font-size: 12px; color: #333;">上门回收</div>
+                </div>
+                <div style="width: 20px; height: 1px; background-color: #e5e5e5;"></div>
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #3b82f6; color: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;">
+                        3
+                    </div>
+                    <div style="font-size: 12px; color: #333;">称重结算</div>
+                </div>
+                <div style="width: 20px; height: 1px; background-color: #e5e5e5;"></div>
+                <div style="flex: 1; text-align: center;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #3b82f6; color: #fff; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px;">
+                        4
+                    </div>
+                    <div style="font-size: 12px; color: #333;">完成回收</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 最近订单 -->
+        <div class="home-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                <div class="home-card-title" style="margin-bottom: 0;">最近订单</div>
+                <div style="font-size: 12px; color: #3b82f6;" onclick="navigateTo('orders')">查看全部</div>
+            </div>
+            
+            <div style="margin-top: 16px;">
+                <div class="order-item" onclick="navigateTo('order-detail')">
+                    <div class="order-header">
+                        <span class="order-id">订单号: ORD-20260406-001</span>
+                        <span class="status-tag status-completed">已完成</span>
+                    </div>
+                    <div class="order-body">
+                        <span class="order-customer">大家电回收</span>
+                        <span class="order-amount">¥1200</span>
+                    </div>
+                    <div class="order-footer">
+                        <span class="order-time">2026-04-06 10:30</span>
+                    </div>
+                </div>
+                
+                <div class="order-item" onclick="navigateTo('order-detail')">
+                    <div class="order-header">
+                        <span class="order-id">订单号: ORD-20260405-015</span>
+                        <span class="status-tag status-processing">进行中</span>
+                    </div>
+                    <div class="order-body">
+                        <span class="order-customer">小数码回收</span>
+                        <span class="order-amount">¥850</span>
+                    </div>
+                    <div class="order-footer">
+                        <span class="order-time">2026-04-05 16:30</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 回收知识 -->
+        <div class="home-card">
+            <div class="home-card-title">回收知识</div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px;">
+                <div style="flex: 1; margin-right: 12px;">
+                    <div style="background-color: #f0f9ff; border-radius: 8px; padding: 16px; height: 100%;">
+                        <div style="font-size: 14px; font-weight: 500; color: #333; margin-bottom: 8px;">回收常识</div>
+                        <div style="font-size: 12px; color: #666; line-height: 1.4;">了解电子电器回收的基本常识，让回收更环保</div>
+                    </div>
+                </div>
+                <div style="flex: 1;">
+                    <div style="background-color: #f0fdf4; border-radius: 8px; padding: 16px; height: 100%;">
+                        <div style="font-size: 14px; font-weight: 500; color: #333; margin-bottom: 8px;">环保知识</div>
+                        <div style="font-size: 12px; color: #666; line-height: 1.4;">电子垃圾如何处理？环保回收，从我做起</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 底部导航栏 -->
+    <div class="tab-bar">
+        <a href="home.html" class="tab-item active">
+            <i class="fas fa-home"></i>
+            <span>首页</span>
+        </a>
+        <a href="orders.html" class="tab-item">
+            <i class="fas fa-shopping-cart"></i>
+            <span>订单</span>
+        </a>
+        <a href="appointment.html" class="tab-item">
+            <i class="fas fa-plus-circle"></i>
+            <span>预约</span>
+        </a>
+        <a href="profile.html" class="tab-item">
+            <i class="fas fa-user"></i>
+            <span>我的</span>
+        </a>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
